@@ -1,0 +1,1 @@
+![Ryzen power usage](https://i.imgur.com/vnoHs6c.png)
